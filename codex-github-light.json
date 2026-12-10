@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "id": "codex-github-light",
+    "name": "Codex · GitHub Light",
+    "variant": "light",
+    "description": "Codex desktop's GitHub appearance for OpenChamber.",
+    "version": "1.0.0",
+    "author": "Juan Treminio",
+    "tags": ["light", "palette", "codex", "github"]
+  },
+  "config": {
+    "fonts": {
+      "sans": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"
+    }
+  },
+  "colors": {
+    "primary": {
+      "base": "#0969da",
+      "foreground": "#ffffff",
+      "hover": "#075fca",
+      "active": "#0550ae"
+    },
+    "surface": {
+      "background": "#ffffff",
+      "foreground": "#1f2328",
+      "muted": "#f6f6f6",
+      "mutedForeground": "#63666a",
+      "elevated": "#ffffff",
+      "subtle": "#f4f4f4",
+      "edge": "#1f23281e"
+    },
+    "interactive": {
+      "border": "#1f232814",
+      "borderHover": "#1f23281e",
+      "borderFocus": "#0969da",
+      "focusRing": "#0969da",
+      "selection": "#dfecfa",
+      "selectionForeground": "#1f2328",
+      "hover": "#1f23280e",
+      "active": "#1f232819",
+      "cursor": "#0969da"
+    },
+    "status": {
+      "error": "#cf222e",
+      "warning": "#9a6700",
+      "success": "#1a7f37",
+      "info": "#0969da"
+    },
+    "syntax": {
+      "base": {
+        "background": "#ffffff",
+        "foreground": "#1f2328",
+        "comment": "#6e7781",
+        "keyword": "#cf222e",
+        "string": "#0a3069",
+        "number": "#0550ae",
+        "function": "#8250df",
+        "variable": "#1f2328",
+        "type": "#953800",
+        "operator": "#cf222e"
+      },
+      "tokens": {
+        "variableProperty": "#0550ae",
+        "parameter": "#1f2328",
+        "boolean": "#0550ae",
+        "punctuation": "#1f2328",
+        "stringEscape": "#116329",
+        "tag": "#116329",
+        "jsxTag": "#116329",
+        "regex": "#0a3069"
+      },
+      "highlights": {
+        "diffAdded": "#1a7f37",
+        "diffAddedBackground": "#1a7f3726",
+        "diffRemoved": "#cf222e",
+        "diffRemovedBackground": "#cf222e26",
+        "lineNumber": "#8c959f",
+        "lineNumberActive": "#1f2328"
+      }
+    },
+    "chat": {
+      "background": "#ffffff",
+      "userMessageBackground": "#f4f4f4",
+      "divider": "#1f232814"
+    },
+    "markdown": {
+      "link": "#0969da",
+      "inlineCode": "#1f2328",
+      "inlineCodeBackground": "#f4f4f4",
+      "listMarker": "#63666a"
+    },
+    "pr": {
+      "merged": "#8250df"
+    }
+  },
+  "parts": {
+    "header": {
+      "background": "#ffffff"
+    },
+    "iconRail": {
+      "background": "#f6f6f6"
+    },
+    "sidebar": {
+      "background": "#f6f6f6",
+      "edge": {
+        "color": "#1f232814",
+        "width": 1
+      }
+    },
+    "contextPanel": {
+      "background": "#ffffff"
+    },
+    "userMessage": {
+      "background": "#f4f4f4",
+      "foreground": "#1f2328",
+      "corners": "round",
+      "accentEdge": {
+        "color": "transparent",
+        "width": 0
+      },
+      "border": {
+        "color": "transparent",
+        "width": 0
+      }
+    },
+    "composer": {
+      "background": "#ffffff",
+      "focusBorderColor": "#0969da",
+      "shadow": {
+        "color": "#1f23280d",
+        "y": 2,
+        "blur": 8
+      }
+    },
+    "sessionRow": {
+      "selectedBackground": "#e9e9e9",
+      "selectedForeground": "#1f2328",
+      "selectedEdge": {
+        "color": "transparent",
+        "width": 0
+      }
+    }
+  }
+}
